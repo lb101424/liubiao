@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的第一个网页</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            padding: 20px;
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+            background: #f5f5f5;
+        }
+        .title {
+            text-align: center;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        .title a {
+            color: #0000ee;
+            text-decoration: underline;
+        }
+        table {
+            width: 100%;
+            max-width: 720px;
+            margin: 0 auto;
+            table-layout: fixed;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 10px;
+            text-align: center;
+            vertical-align: middle;
+        }
+        .side-column { width: 25%; }
+        .middle-column { width: 50%; }
+        .pic-box {
+            border: 1px dashed #bbb;
+            border-radius: 8px;
+            padding: 12px;
+            background: #fff;
+        }
+        .pic-box img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        .placeholder {
+            color: #999;
+            font-size: 14px;
+            padding: 24px 8px;
+            display: none;
+        }
+        @media screen and (max-width: 479px) {
+            body { padding: 10px; }
+            .side-column { display: none; }
+            .middle-column { width: 100%; }
+            .title { font-size: 18px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="title">
+        我的第一个网页（<a href="http://www.jxnu.edu.cn/" target="_blank">江西师范大学</a>）
+    </div>
+
+    <table>
+        <tr>
+            <td class="side-column"></td>
+            <td class="middle-column">
+                <div class="pic-box">
+                    <img src="new_files/image001.png" alt="网页图片"
+                         onerror="this.style.display='none';document.getElementById('ph').style.display='block';">
+                    <div class="placeholder" id="ph">图片待上传：把图片放到 new_files 文件夹，命名 image001.png</div>
+                </div>
+            </td>
+            <td class="side-column"></td>
+        </tr>
+    </table>
+
+</body>
+</html>
